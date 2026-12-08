@@ -13,6 +13,8 @@ All hotkeys apply only while `Battles-Win.exe` is the active window.
 | E | Right power (7) |
 | A | Left upgrade (comma) |
 | D | Right upgrade (period) |
+| Shift+A | Upgrade left 4 times, then right 2 times |
+| Shift+D | Upgrade right 4 times, then left 2 times |
 | G | Remove selected tower (Backspace) |
 
 To stop the script, right-click its AutoHotkey system tray icon and choose Exit.

@@ -19,6 +19,15 @@ e::7
 a::,
 d::.
 
+; Max out the preferred upgrade path on the selected tower.
++a::UpgradeTower("{, 4}{. 2}")
++d::UpgradeTower("{. 4}{, 2}")
+
+UpgradeTower(upgrades) {
+    SetKeyDelay 40, 40
+    SendEvent upgrades
+}
+
 ; Remove the selected tower.
 g::Backspace
 
